@@ -1,0 +1,32 @@
+{% extends 'main/layout.html' %}
+{% load static%}
+
+
+
+{% block title %}Главная страница{%endblock %}
+
+
+{% block slipe %}
+
+             <div class="guga">
+                 <h1>Главная страница</h1>
+                 <p>Хотите купить себе новую машину? Но не знаете какую. То вам к нам. Магазин Skoda Slipe. У нас самые лучшие и новые машины, по хорошей цене.</p>
+
+
+             </div>
+<main>
+    <div class="soso">
+        <img src="{% static 'main/img/Skoda2.jpg'%}" alt="sk">
+        <p>Skoda Octavia, 2021 год. 2630000 ₽</p>
+        
+        
+        
+    </div>
+
+
+    <div class="mimi">
+        <img src="{%static 'main/img/Skoda3.jpg'%}" alt="sk">
+    </div>
+</main>
+
+{% endblock %}
